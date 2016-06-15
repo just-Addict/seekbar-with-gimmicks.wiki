@@ -1,6 +1,8 @@
-#gridWeight
+#GRID
 
-The setting *gridWeight* determines the intensity of the color of gridlines. Values below 1 will make the lines darker, values above 1 will make the lines lighter. Other settings that affect the appearance are [gridSize](settings_gridSize.md) and [gridGamma](settings_gridGamma.md).
+##gridWeight
+
+The setting *gridWeight* determines the intensity of the color of gridlines. Values below 1 will make the lines darker, values above 1 will make the lines lighter. Other settings that affect the appearance are [gridSize](settings_gridSize) and [gridGamma](settings_gridGamma).
 
 ![gridWeight 0.5](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/settings/gridWeight_2.0.png)  
 gridWeight 2.0

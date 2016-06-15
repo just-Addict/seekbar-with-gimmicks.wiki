@@ -1,6 +1,8 @@
-#gridGamma
+#GRID
 
-The setting *gridGamma* controls the intensity of the gridline color. Values must be larger than 0. Values lower than 1 make lines darker, values larger than 1 make lines lighter. Other settings that affect the appearance are [gridSize](settings_gridSize.md) and [gridWeight](settings_gridWeight.md).
+##gridGamma
+
+The setting *gridGamma* controls the intensity of the gridline color. Values must be larger than 0. Values lower than 1 make lines darker, values larger than 1 make lines lighter. Other settings that affect the appearance are [gridSize](settings_gridSize) and [gridWeight](settings_gridWeight).
 
 ![gridGamma 0.5](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/settings/gridGamma_0.5.png)  
 gridGamma 0.5

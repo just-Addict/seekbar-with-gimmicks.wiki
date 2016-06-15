@@ -1,4 +1,6 @@
-#Grid Directives
+#GRID
+
+##Grid Directives
 
 ![GRID_VERTICAL](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/features/grid_vertical.png)  
 GRID_VERTICAL  
