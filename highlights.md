@@ -30,5 +30,8 @@ OUTLINE_HIGHLIGHT
 NOISE_HIGHLIGHT adds a noise pattern to create a smoke or fire like effect depending on chosen color
 
 ![ZOOM](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/highlights/zoom_highlight.png)  
-Zoom Highlight is technically not a highlight, but since it uses the same display method it is included here.  
+ZOOM_HIGHLIGHT is technically not a highlight, but since it uses the same display method it is included here.  
 What it does is to highlight that part of the waveform that would be visible when scrollmode is activated, like a document map in a wordprocessor or text editor.
+
+The area highlighted in the above image corresponds to the whole image shown below.  
+![ZOOMDETAIL](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/highlights/zoom_highlight_detail.png)  
