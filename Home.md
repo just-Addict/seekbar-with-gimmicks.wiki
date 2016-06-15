@@ -47,4 +47,4 @@ Currently the seekbar-with-gimmicks has the following features:
 
 Besides the directives there are also some settings you can change to tune the behavior of some of these directives.
 
-Use the sidebar to see descriptions and screenshots of how settings and directives alter the appearance of the waveform. Please note that most screenshots will be using different shades of gray. This indicates that colors can be freely selected and applied. Consequently you will also see screenshots in color where the color is either controled by presets or procedurally.
+Use the sidebar to see descriptions and screenshots of how settings and directives alter the appearance of the waveform. Please note that most screenshots will be using different shades of gray. This indicates that colors can be freely selected and applied. Consequently you will also see screenshots in color where the color is either controled by presets or procedurally (unless otherwise indicated).
