@@ -23,9 +23,9 @@ Together these 6 directives allow to create a total of 15 difference appearances
 
 For instance consider the below images:  
 
-![](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/settings/grid_4_1_0.8.png)  
+![](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/settings/grid_4.0_1.0_0.8.png)  
 A gridSize of 4, a gridWeight of 1 and a gridGamma of 0.8  
-![](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/settings/grid_4_3_1.2.png)  
+![](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/settings/grid_4.0_3.0_1.2.png)  
 A gridSize of 4, a gridWeight of 3 and a gridGamma of 1.2  
 
-As you can see, there is no obvious difference in appearance.
+As you can see, there is no obvious difference in appearance. If you look closer there is a very small difference in color intensity of the lines, but this depends totally on the selected colors.
