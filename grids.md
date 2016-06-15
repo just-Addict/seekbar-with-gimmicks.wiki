@@ -13,13 +13,19 @@ The directives that alter the appearance are:
 
 - [GRID_VERTICAL](directives_grid)  - only draws the horizontal lines, creating a top-to-bottom grid
 - [GRID_HORIZONTAL](directives_grid) - only draws the vertical lines, creating a left-to-right grid
-- [ABOVE_WAVE](directives_grid) - only draws lines above and outside of the waveform
-- [BELOW_WAVE](directives_grid) - only draws lines below and outside of the waveform
-- [INSIDE_WAVE](directives_grid) - only draws lines inside of the waveform
-- [OUTSIDE_WAVE](directives_grid) - only draws lines outside of the waveform
+- [ABOVE_WAVE](directives_grid) - only draws lines above and outside of the waveform (req. GRID_VERTICAL and/or GRID_HORIZONTAL)
+- [BELOW_WAVE](directives_grid) - only draws lines below and outside of the waveform (req. GRID_VERTICAL and/or GRID_HORIZONTAL)
+- [INSIDE_WAVE](directives_grid) - only draws lines inside of the waveform (req. GRID_VERTICAL and/or GRID_HORIZONTAL)
+- [OUTSIDE_WAVE](directives_grid) - only draws lines outside of the waveform (req. GRID_VERTICAL and/or GRID_HORIZONTAL)
 
 ---
 Together these 6 directives allow to create a total of 15 difference appearances and this is even without taking the different settings into account. However, when changing the values of settings, please be aware that not every combination gives a different result. 
 
-For instance:  
-A grid using gridSize of 4, a gridWeight of 1 and a gridGamma of 0.8 will look almost identical to a grid using a gridSize of 4, a gridWeight of 3 and a gridGamma of 1.2 depending on the color shades used.
+For instance consider the below images:  
+
+![](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/settings/grid_4_1_0.8.png)  
+A gridSize of 4, a gridWeight of 1 and a gridGamma of 0.8  
+![](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/settings/grid_4_3_1.2.png)  
+A gridSize of 4, a gridWeight of 3 and a gridGamma of 1.2  
+
+As you can see, there is no obvious difference in appearance.
