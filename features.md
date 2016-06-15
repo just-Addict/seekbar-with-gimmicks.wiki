@@ -10,7 +10,7 @@ Static Noise (waveform uses color here to make it stand out but both are configu
 Moving Noise (Animates with user defined speed) (waveform uses color here to make it stand out but both are configurable)
 
 ![TIME_SCALE](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/features/time_scale.png)  
-Time Scale
+Time Scale (both Time Scale and Axis will hide the seconds when (tracklength in seconds*2)+1 is larger than the longest edge of the waveform window in pixels)
 
 ![TIME_AXIS](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/features/time_axis.png)  
 Time Axis
