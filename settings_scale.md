@@ -8,14 +8,14 @@ The default value is set to 0.95 but if you are going to use the time scale it i
 
 Below images show the effect of this setting:
 
-![scaled](scaling_0.95.png)
+![scaled](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/settings/scaling_0.95.png)
 Scaled to 0.95  
 
-![not_scaled](no_scaling.png)
+![not_scaled](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/settings/no_scaling.png)
 No scaling applied  
 
 Although it is not advised, you **can** supply a scaling factor larger than 1.0 which will make the above waveform look like this:
-![over_scaled](over_scaling.png)
+![over_scaled](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/settings/over_scaling_1.35.png)
 Over scaling to 1.35
 
 Situations where you might want to over scale likely won't come by that often, but in cases where a track only contains a few high peaks and these peaks don't show in the final waveform*, over scaling could be used to still make the waveform fit the window (for whatever reason you see fit).
