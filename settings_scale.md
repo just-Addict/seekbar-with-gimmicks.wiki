@@ -18,10 +18,10 @@ With SCALE_CMAGNITUDE these values only apply to the current channel and with SC
 ---
 The below two images show the difference between channel magnitude scaling and track magnitude scaling. From top to bottom the channel order is front left, front right, center, LFE, rear left and rear right.
 
-![TRACK_MAGNITUDE_SCALING](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/settings/magnitude_scaling_(track).png)  
+![TRACK_MAGNITUDE_SCALING](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/directives/magnitude_scaling_(track).png)  
 Track Magnitude Scaling
 
-![CHANNEL_MAGNITUDE_SCALING](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/settings/magnitude_scaling_(channel).png)  
+![CHANNEL_MAGNITUDE_SCALING](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/directives/magnitude_scaling_(channel).png)  
 Channel Magnitude Scaling
 
 As you can see, with channel magnitude scaling the LFE channel is scaled exaggeratedly. 
