@@ -1,6 +1,6 @@
-#GRID
+##GRID
 
-##gridWeight
+###gridWeight
 
 The setting *gridWeight* determines the intensity of the color of gridlines. Values below 1 will make the lines darker, values above 1 will make the lines lighter. Other settings that affect the appearance are [gridSize](settings_gridSize) and [gridGamma](settings_gridGamma).
 

@@ -1,4 +1,4 @@
-#HIGHLIGHTS
+##HIGHLIGHTS
 
 To indicate the area of the waveform that depicts the played part of a track, there are several different highlights to choose from. Each of these highlights can further be affected by the following directives:
 

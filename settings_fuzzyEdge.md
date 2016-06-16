@@ -1,4 +1,6 @@
-#fuzzyEdge
+##SETTINGS
+
+###fuzzyEdge
 
 Another way to influence the edge appearance is done with the setting *fuzzyEdge*. Accepted values lie in the range 0.0-to whatever suits your preference. 
 

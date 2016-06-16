@@ -1,4 +1,6 @@
-#detailLevel
+##SETTINGS
+
+###detailLevel
 
 The spikeyness of the waveform edge can be adjusted with the  setting *detailLevel*. You can only specify values in the range 0.0-4.0, higher or lower values will have no effect.
 

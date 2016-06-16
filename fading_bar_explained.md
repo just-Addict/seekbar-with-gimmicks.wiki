@@ -1,6 +1,6 @@
-#FADING_BAR
+##FADING_BAR
 
-##Fading Bar Explained
+###Fading Bar Explained
 
 ![FADING_EXPLANATION](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/positionbars/fading_combined_view.png)  
 

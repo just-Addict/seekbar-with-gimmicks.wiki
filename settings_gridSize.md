@@ -1,6 +1,6 @@
-#GRID
+##GRID
 
-##gridSize
+###gridSize
 
 The setting *gridSize* determines the distance between the individual gridlines. Value must be larger than 1. Other settings that affect the appearance are [gridWeight](settings_gridWeight) and [gridGamma](settings_gridGamma).
 

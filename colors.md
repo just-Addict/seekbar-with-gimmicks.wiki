@@ -1,4 +1,4 @@
-#Color Presets
+##Color Presets
 
 ![China](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/colors/china_colors.png)  
 CHINA_COLORS  

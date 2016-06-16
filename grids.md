@@ -1,4 +1,4 @@
-#GRID
+##GRID
 
 The waveform can optionally be overlayed with a grid. There are several settings and directives that influence the grid drawing in different ways. There are 3 settings to control size, weight and color instensity, and 6 directives to control appearance.
  ---
@@ -25,6 +25,7 @@ For instance consider the below images:
 
 ![](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/settings/grid_4.0_1.0_0.8.png)  
 A gridSize of 4, a gridWeight of 1 and a gridGamma of 0.8  
+
 ![](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/settings/grid_4.0_3.0_1.2.png)  
 A gridSize of 4, a gridWeight of 3 and a gridGamma of 1.2  
 

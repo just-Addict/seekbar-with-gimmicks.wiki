@@ -1,6 +1,6 @@
-#GRID
+##GRID
 
-##gridGamma
+###gridGamma
 
 The setting *gridGamma* controls the intensity of the gridline color. Values must be larger than 0. Values lower than 1 make lines darker, values larger than 1 make lines lighter. Other settings that affect the appearance are [gridSize](settings_gridSize) and [gridWeight](settings_gridWeight).
 

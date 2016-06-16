@@ -1,4 +1,4 @@
-#Features
+##Features
 
 ![EMBOSSED](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/features/embossed.png)  
 Embossed
