@@ -1,6 +1,7 @@
 - [Home](Home)
 - [Features](features)
 - Settings
+	- [Scaling](settings_scale)
 	- [Detail Level](settings_detailLevel)
 	- [Fuzzy Edge](settings_fuzzyEdge)
 	- [Grid](grids)

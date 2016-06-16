@@ -2,7 +2,7 @@
 
 ###lineWeight
 
-The thickness of the Outline can be adjusted through the setting *lineWeight*. Accepted values are in the range 1.0-personal preference. As you can see below, a higher value also introduces fuzzy edges. The appearance of the edges fuzzyness can be controlled by the  [*linePower*](settings-linePower) setting.
+The thickness of the Outline can be adjusted through the setting *lineWeight*. Accepted values are in the range 1.0-personal preference. As you can see below, a higher value also introduces fuzzy edges. The appearance of the edges fuzzyness can be controlled by the  [*linePower*](settings_linePower) setting.
 
 Examples:
 
