@@ -4,12 +4,12 @@ To indicate the area of the waveform that depicts the played part of a track, th
 
 - INNER_HIGHLIGHT - affects only the waveform part of the played part and leaves background as-is
 - INVERT_HIGHLIGHT - swaps background and foreground color of the played part
-- MIRROR_HIGHLIGHT - puts the highlight on the *to-be-played* of the track's waveform
+- MIRROR_HIGHLIGHT - puts the highlight on the *to-be-played* part of the track's waveform
 
 ---
 
 ![NORMAL](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/highlights/normal_highlight.png)  
-NORMAL_HIGHLIGHT  
+NORMAL_HIGHLIGHT (transparency of the highlight can be adjusted with the setting *shadeAlpha*) 
 
 ![GRAYED](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/highlights/grayed_highlight.png)  
 GRAYED_HIGHLIGHT  

@@ -2,6 +2,7 @@
 - [Features](features)
 - Settings
 	- [Scaling](settings_scale)
+		- [Scale Directives](directives_scale)
 	- [Brightness/Contrast](settings_brightness_contrast)
 	- [Detail Level](settings_detailLevel)
 	- [Fuzzy Edge](settings_fuzzyEdge)
