@@ -24,7 +24,7 @@ Channel Magnitude Scaling
 
 As you can see, with channel magnitude scaling the LFE channel is scaled exaggeratedly. 
 
-How ASYMETRIC influences the waveform is show in the below two images.  
+How ASYMETRIC influences the waveform is shown in the below two images.  
 ![STANDARD_MAGNITUDE_SCALING](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/directives/magnitude_standard.png)  
 Without asymetric scaling
 
