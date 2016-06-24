@@ -14,10 +14,10 @@ INSIDE_BAR
 OUTSIDE_BAR  
 
 ![LOL_A](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/positionbars/lol_bar_a.png)  
-LOL_BAR Introducing Pac Bard. Pac Bard is always hungry just like his better known cousin. However, since there are no energy pills to be found in a waveform, he satisfies himself instead with consuming the interior of the waveform when using a solid form.  
+LOL_BAR Introducing Pac Bard. Pac Bard is always hungry just like his better known cousin. However, since there are no energy pills to be found in a waveform, he satisfies himself instead with consuming the interior of waveforms
 
 ![LOL_B](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/positionbars/lol_bar_b.png)  
-LOL_BAR If you thought to get around that by removing the inside and just use an outline, than you are in for a surprise. If nothing is to be found on the inside, Pac Bard will make do with the outline itself and completely devour the waveform.  
+LOL_BAR And if you thought to get around that by just using an outline waveform, than you are in for a surprise. If nothing is to be found on the inside, Pac Bard will make do with the outline itself and completely devour the waveform.  
 
 ![FIRE](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/positionbars/poormans_firebar.png)  
-FIRE_BAR
+FIRE_BAR This is not a real fire effect, but just some random noise in a double-wide position bar giving the impression of a burning fuse. (at least that is what I hope it looks like :) )

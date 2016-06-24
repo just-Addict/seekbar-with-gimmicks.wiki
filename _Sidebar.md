@@ -1,4 +1,5 @@
 - [Home](Home)
+- [Introduction](introduction)
 - Settings
 	- [Scaling](settings_scale)
 	- [Brightness/Contrast](settings_brightness_contrast)
