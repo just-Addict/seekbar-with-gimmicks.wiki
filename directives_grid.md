@@ -1,4 +1,4 @@
-##GRID
+##Directives
 
 ###Grid Directives
 

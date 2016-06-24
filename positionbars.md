@@ -4,7 +4,7 @@
 NORMAL_BAR the default bar we are all familiar with.
 
 ![FADING](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/positionbars/fading_bar_001_099.png)  
-FADING_BAR from:0.01 to:0.99*  
+FADING_BAR (with *fadeFrom* set to 0.01  and *fadeTo*  set to 0.99)  
 *For an explanation of arguments for the Fading Bar see [here](fading_bar_explained)  
 
 ![INSIDE](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/positionbars/inside_bar.png)  

@@ -1,4 +1,6 @@
-##Color Presets
+##Directives
+
+###Color Preset Directives
 
 ![China](https://github.com/just-Addict/seekbar-with-gimmicks/wiki/colors/china_colors.png)  
 CHINA_COLORS  
